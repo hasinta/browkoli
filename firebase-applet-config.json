@@ -1,12 +1,12 @@
 {
-  "projectId": "ID_PROYEK_BARU",
-  "appId": "APP_ID_BARU",
-  "apiKey": "API_KEY_BARU",
-  "authDomain": "ID_PROYEK_BARU.firebaseapp.com",
+  "projectId": "brokoli-197a2",
+  "appId": "1:672245524099:web:cc647ca62162e339a45db6",
+  "apiKey": "AIzaSyB6KcPr8AY4lUeJ8L9dO_tpi_kSP4mEHvM",
+  "authDomain": "brokoli-197a2.firebaseapp.com",
   "firestoreDatabaseId": "(default)",
-  "storageBucket": "ID_PROYEK_BARU.firebasestorage.app",
-  "messagingSenderId": "SENDER_ID_BARU",
-  "measurementId": "",
+  "storageBucket": "brokoli-197a2.firebasestorage.app",
+  "messagingSenderId": "672245524099",
+  "measurementId": "G-YWQM7CWX5W",
   "oAuthClientId": "",
   "recaptchaSiteKey": ""
 }
